@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+kafka-lab-venv/
+.env
